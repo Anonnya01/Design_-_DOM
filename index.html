@@ -14,7 +14,7 @@
       rel="stylesheet"
     />
     <!-- /// -->
-    <style>
+    <!-- <style>
       /* Apply borders to all elements */
       * {
         border: 1px solid red;
@@ -23,28 +23,55 @@
       body {
         border: 2px dashed green;
       }
-    </style>
+    </style> -->
   </head>
   <body>
-    
+    <!-- Buttons Section -->
+    <!-- onclick="makeButtonDisable('500', 'payment-done')" -->
+    <section id="comment-history"></section>
+    <section
+      id="share-button-parent"
+      class="flex items-center justify-center h-screen gap-4"
+    >
+      <input class="outline" type="text" id="comment-input" value="" />
+      <button
+        id="like-button"
+        class="px-6 py-3 text-white bg-pink-600 rounded-lg btn-primary"
+      >
+        <span id="like-number">0</span>
+        Like
+      </button>
+      <button
+        id="comment-button"
+        class="px-6 py-3 text-white bg-pink-600 rounded-lg btn-primary"
+      >
+        Comment
+      </button>
+      <button
+        id="share-button"
+        class="px-6 py-3 text-white bg-pink-600 rounded-lg btn-primalg"
+      >
+        Share
+      </button>
+    </section>
 
     <!-- Hero Section -->
-    <section class="hero-section">
+    <section class="flex flex-col items-center justify-center mb-20 hero-section">
       <!-- Hero Text -->
 
       <h1>A Happier Pet. A Happier You.</h1>
-      <p>
+      <p class="p-5">
         Find Your New Best Friend. Stock Up on Joy. Your one-stop for ethical
         pets, expert advice, and everything you need for a thriving companion.
       </p>
-      <button>Learn More</button>
+      <button class="p-4 mb-3 text-white rounded-md x-6 bg-cyan-700 ">Learn More</button>
 
       <!-- Hero Image -->
 
-      <div class="w-[800px]">
+      <div class="w-[800px] ">
         <img
           id="aqurium-img"
-          class="w-[800px]"
+          class="w-[800px] rounded-lg"
           src="./images/aqurium.jpg"
           alt=""
         />
@@ -53,7 +80,85 @@
 
     <!-- Pets Section -->
     <!-- Grid -->
-    
-    <script src="./index.js"></script>
+    <section class="grid grid-cols-3 gap-2 space-x-4 space-y-4">
+      <h1 class="text-3xl font-bold">Our Pets</h1>
+      <!-- Single Pet Card -->
+      <div class="w-full border rounded-lg">
+        <figure>
+          <img
+            class="w-full rounded-lg"
+            src="https://i.ibb.co.com/p0w744T/pet-1.jpg"
+            alt="Image of Dog - Sunny, Golden Retriever"
+          />
+        </figure>
+        <article class="p-4 mt-2 space-y-2">
+          <h3 class="text-xl font-bold">Sunny</h3>
+          <p><i class="bx bx-table-cells-large"></i> Breed: Golden Retriever</p>
+          <p><i class="bx bx-calendar-alt"></i> Birth: 2023-01-15</p>
+          <p><i class="bx bx-male"></i> Gender: Male</p>
+          <p><i class="bx bx-dollar-circle"></i> Price: 1200</p>
+          <div class="flex gap-3">
+            <button class="flex-1 px-6 py-3 border border-cyan-700">
+              <i class="bx bx-like"></i>
+            </button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Adopt</button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Details</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Single Pet Card -->
+      <div class="w-full border rounded-lg">
+        <figure>
+          <img
+            class="w-full rounded-lg"
+            src="https://i.ibb.co.com/p0w744T/pet-1.jpg"
+            alt="Image of Dog - Sunny, Golden Retriever"
+          />
+        </figure>
+        <article class="p-4 mt-2 space-y-2">
+          <h3 class="text-xl font-bold">Sunny</h3>
+          <p><i class="bx bx-table-cells-large"></i> Breed: Golden Retriever</p>
+          <p><i class="bx bx-calendar-alt"></i> Birth: 2023-01-15</p>
+          <p><i class="bx bx-male"></i> Gender: Male</p>
+          <p><i class="bx bx-dollar-circle"></i> Price: 1200</p>
+          <div class="flex gap-3">
+            <button class="flex-1 px-6 py-3 border border-cyan-700">
+              <i class="bx bx-like"></i>
+            </button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Adopt</button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Details</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Single Pet Card -->
+      <div class="w-full border rounded-lg">
+        <figure>
+          <img
+            class="w-full rounded-lg"
+            src="https://i.ibb.co.com/p0w744T/pet-1.jpg"
+            alt="Image of Dog - Sunny, Golden Retriever"
+          />
+        </figure>
+        <article class="p-4 mt-2 space-y-2">
+          <h3 class="text-xl font-bold">Sunny</h3>
+          <p><i class="bx bx-table-cells-large"></i> Breed: Golden Retriever</p>
+          <p><i class="bx bx-calendar-alt"></i> Birth: 2023-01-15</p>
+          <p><i class="bx bx-male"></i> Gender: Male</p>
+          <p><i class="bx bx-dollar-circle"></i> Price: 1200</p>
+          <div class="flex gap-3">
+            <button class="flex-1 px-6 py-3 border border-cyan-700">
+              <i class="bx bx-like"></i>
+            </button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Adopt</button>
+            <button class="flex-1 px-6 py-3 bg-cyan-700">Details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <script src="index.js"></script>
   </body>
 </html>
